@@ -115,7 +115,6 @@ brew "redis", restart_service: true
 brew "rlwrap"
 brew "ruby", link: true
 brew "rustup"
-brew "cargo-watch"
 brew "sbt" unless is_work_machine
 brew "sccache"
 brew "scala" unless is_work_machine
