@@ -87,8 +87,6 @@ brew "lua-language-server"
 brew "maven" if hostname.start_with?("cadmus")
 brew "mdbook"
 brew "mosh"
-brew "mycli"
-brew "mysql"
 brew "notmuch"
 brew "neomutt"
 brew "nginx"
