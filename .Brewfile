@@ -135,6 +135,7 @@ brew "neovim"
 brew "weave"  # syntax-aware merge
 brew "w3m"
 brew "watch"
+brew "watchexec"
 brew "wget"
 brew "yarn"
 brew "yt-dlp" unless is_work_machine
