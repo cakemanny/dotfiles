@@ -195,6 +195,7 @@ if is_work_machine
   brew "openjdk@17"
   brew "openjdk@21"
   brew "openssl@3"
+  brew "pi-coding-agent"
   brew "pkl"
   brew "plantuml"
   brew "pnpm"
@@ -206,6 +207,7 @@ if is_work_machine
   brew "python@3.11"
   brew "python@3.12"
   brew "python@3.13"
+  brew "sandvault"
   cask "stackit"
   cask "slack-cli"
   brew "taplo" # toml formatting

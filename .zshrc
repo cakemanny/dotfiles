@@ -269,6 +269,10 @@ alias dhost="docker run -it --rm --privileged --pid host alpine nsenter -t 1 -m 
 alias p='pnpm'
 alias pifl='pnpm install --frozen-lockfile'
 
+if [[ "$(hostname)" == "bm-dan-laptop" ]]; then
+    alias pi='CF_ACCESS_TOKEN="$(cloudflared access login --no-verbose https://ai.bettermarks.com)" pi'
+fi
+
 # -------------------- Completions --------------------
 
 # case insensitive and substring completion
