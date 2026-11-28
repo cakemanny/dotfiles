@@ -13,8 +13,7 @@ brew "readline"
 brew "automake"
 brew "binutils"
 brew "bottom"  # like top - but modern
-tap "oven-sh/bun"
-brew "oven-sh/bun/bun"  # fast javascript runtime
+brew "bun"  # fast javascript runtime
 brew "ocaml"
 brew "camlp5"
 brew "clang-format"
@@ -94,7 +93,6 @@ brew "nmap"
 brew "node"
 brew "pnpm"
 brew "opam"
-tap "anomalyco/tap"
 brew "opencode"
 brew "ollama"  # llm model runner
 brew "pandoc"
