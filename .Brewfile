@@ -75,7 +75,6 @@ brew "krew"
 brew "kind"
 brew "k3d"
 brew "stern"  # for tailing multiple pod logs simulteously
-brew "fluxctl" if hostname.start_with?("cadmus")
 #brew "leiningen"
 # great embedded key value database
 brew "leveldb"
