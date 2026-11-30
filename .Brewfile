@@ -181,6 +181,7 @@ if is_work_machine
   brew "go@1.24"
   brew "go@1.25"
   brew "golangci-lint"
+  brew "growthbook/tap/growthbook"
   brew "ionosctl"
   brew "k9s"
   brew "kcl"
