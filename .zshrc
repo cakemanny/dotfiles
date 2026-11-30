@@ -231,14 +231,6 @@ alias gcof='git checkout $(git for-each-ref --sort=-committerdate refs/heads/ | 
 alias pip='test -n "$VIRTUAL_ENV" && env pip'
 alias mutt='neomutt'
 
-function doco {
-    if [[ $PWD == $HOME/src/local-dev-stack* ]] && [[ -x $HOME/src/local-dev-stack/doco.sh ]]; then
-        $HOME/src/local-dev-stack/doco.sh "$@"
-    else
-        docker compose "$@"
-    fi
-}
-
 # because I'm so vimmed
 alias ':e'='vim'
 
@@ -258,6 +250,7 @@ alias kln='kubectl get -o name ns | sed "s|^.*/|  |;\|$(krn)|s/ /*/"'
 alias kcn='kubectl config set-context --current --namespace "$(kln | fzf -e | sed "s/^..//")"'
 
 # - docker aliases -
+alias doco='docker compose'
 alias dils='docker image ls'
 alias _docker-image-select=$'docker image ls --format=table | fzf -e --multi --height=50% --border --header-lines=1 | awk \'{ print $1 ":" $2 }\''
 alias drmi='_docker-image-select | xargs docker image rm'
