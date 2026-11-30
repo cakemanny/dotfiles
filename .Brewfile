@@ -13,8 +13,7 @@ brew "readline"
 brew "automake"
 brew "binutils"
 brew "bottom"  # like top - but modern
-tap "oven-sh/bun"
-brew "oven-sh/bun/bun"  # fast javascript runtime
+brew "bun"  # fast javascript runtime
 brew "ocaml"
 brew "camlp5"
 brew "clang-format"
@@ -76,7 +75,6 @@ brew "krew"
 brew "kind"
 brew "k3d"
 brew "stern"  # for tailing multiple pod logs simulteously
-brew "fluxctl" if hostname.start_with?("cadmus")
 #brew "leiningen"
 # great embedded key value database
 brew "leveldb"
@@ -87,8 +85,6 @@ brew "lua-language-server"
 brew "maven" if hostname.start_with?("cadmus")
 brew "mdbook"
 brew "mosh"
-brew "mycli"
-brew "mysql"
 brew "notmuch"
 brew "neomutt"
 brew "nginx"
@@ -96,7 +92,6 @@ brew "nmap"
 brew "node"
 brew "pnpm"
 brew "opam"
-tap "anomalyco/tap"
 brew "opencode"
 brew "ollama"  # llm model runner
 brew "pandoc"
@@ -136,6 +131,7 @@ brew "neovim"
 brew "weave"  # syntax-aware merge
 brew "w3m"
 brew "watch"
+brew "watchexec"
 brew "wget"
 brew "yarn"
 brew "yt-dlp" unless is_work_machine
